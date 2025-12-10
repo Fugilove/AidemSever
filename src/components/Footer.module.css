@@ -1,0 +1,47 @@
+.footer {
+  margin-top: 30px;
+  padding: 20px 0;
+  background: #fff;
+  border-top: 1px solid var(--border);
+  box-shadow: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 18px;
+  margin: 0 0 6px;
+}
+
+.head {
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.text {
+  margin: 2px 0;
+  color: var(--muted);
+}
+
+.links {
+  display: grid;
+  gap: 4px;
+}
+
+.socials {
+  display: inline-flex;
+  gap: 8px;
+  color: var(--primary);
+}
+
+@media (max-width: 540px) {
+  .footer {
+    padding: 16px 0;
+  }
+}
+

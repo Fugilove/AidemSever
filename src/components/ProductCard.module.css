@@ -1,0 +1,109 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.thumb {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.thumb img {
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.card:hover img {
+  transform: scale(1.04);
+}
+
+.price {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: linear-gradient(135deg, #1a9cd5, #0ea5e9);
+  color: #fff;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-weight: 800;
+  box-shadow: 0 8px 22px rgba(14, 165, 233, 0.28);
+}
+
+.discount {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  background: rgba(239, 68, 68, 0.92);
+  color: #fff;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 15px;
+  margin: 0;
+  min-height: 40px;
+}
+
+.meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #f1f5f9;
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.rating .material-icons {
+  font-size: 16px;
+  color: #f59e0b;
+}
+
+.actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.actions button {
+  border: none;
+  background: linear-gradient(135deg, var(--primary), #fb923c);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.actions button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+

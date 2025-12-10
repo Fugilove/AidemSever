@@ -1,0 +1,84 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 20px;
+  padding: 24px;
+  position: relative;
+}
+
+.content h1 {
+  margin: 4px 0 8px;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.subtitle {
+  color: var(--muted);
+  max-width: 520px;
+  line-height: 1.5;
+}
+
+.eyebrow {
+  color: #0ea5e9;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-size: 12px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.chips button {
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(14, 165, 233, 0.08);
+  color: #0ea5e9;
+  cursor: pointer;
+  transition: transform 0.15s ease, border 0.15s ease;
+}
+
+.chips button:hover {
+  transform: translateY(-2px);
+  border-color: #0ea5e9;
+}
+
+.illustration {
+  position: relative;
+  background: linear-gradient(135deg, #0f172a, #1a9cd5);
+  border-radius: 16px;
+  color: #e2f3ff;
+  padding: 20px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  min-height: 200px;
+}
+
+.gradient {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 60% 20%, rgba(255, 255, 255, 0.2), transparent);
+}
+
+.illustration p {
+  position: relative;
+  font-weight: 700;
+  font-size: 18px;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .content h1 {
+    font-size: 26px;
+  }
+}
+

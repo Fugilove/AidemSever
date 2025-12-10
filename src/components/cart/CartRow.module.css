@@ -1,0 +1,87 @@
+.row {
+  display: grid;
+  grid-template-columns: 60px 1fr auto auto auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.thumb {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.thumb img {
+  object-fit: cover;
+}
+
+.info {
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-weight: 700;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.qty {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.qty button {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  cursor: pointer;
+}
+
+.price {
+  font-weight: 700;
+}
+
+.remove {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.remove .material-icons {
+  color: #ef4444;
+}
+
+@media (max-width: 640px) {
+  .row {
+    grid-template-columns: 60px 1fr;
+    grid-template-areas:
+      "thumb title"
+      "thumb controls";
+  }
+  .info {
+    grid-area: title;
+  }
+  .qty,
+  .price,
+  .remove {
+    grid-area: controls;
+  }
+}
+

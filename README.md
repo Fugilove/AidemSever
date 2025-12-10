@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# «Северяночка» — онлайн-каталог (Next.js)
 
-## Getting Started
+Перенос ТЗ на Next.js (App Router) с кастомным минималистичным дизайном, поиском, фильтрами, детальной страницей товара, кнопкой «Поделиться» и рабочей корзиной (persist).
 
-First, run the development server:
+## Стек
+- Next.js 16 (App Router, TypeScript)
+- Zustand (корзина с персистом)
+- CSS Modules + глобальные переменные
 
+## Запуск
 ```bash
+cd next-app
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# затем открыть http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Страницы
+- `/` — поиск/каталог: хедер с поиском, hero, автослайдер, фильтры по категориям, сетка карточек, состояния загрузки/ошибок/пусто.
+- `/products/[id]` — детальная: слайдер изображений, метки, характеристики, «Поделиться», «В корзину», блок похожих товаров.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Корзина
+- Значок в хедере, выезжающая панель: изменение количества, удаление, очистка, подсчёт суммы, персист в `localStorage`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## API
+Используется `https://dummyjson.com`:
+- список/поиск: `getProducts`, `searchProducts`
+- категории: `getCategories`
+- категория: `getProductsByCategory`
+- товар: `getProduct`
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## TODO/улучшения
+- Добавить плавный слайдер изображений с жестами, пагинацию/инфинити-скролл.
+- Дебаунс поиска, избранное, купоны/итоги заказа.

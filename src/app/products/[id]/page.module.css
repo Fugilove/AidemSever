@@ -1,0 +1,84 @@
+.breadcrumbs {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 20px;
+  padding: 18px;
+}
+
+.info h1 {
+  margin: 4px 0 6px;
+  font-size: 28px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #f97316;
+  font-size: 12px;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 0 0 6px;
+}
+
+.desc {
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.params {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.params span {
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  font-weight: 600;
+}
+
+.availability {
+  margin: 12px 0;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.storeBadge {
+  background: rgba(34, 197, 94, 0.1);
+  color: #15803d;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+}
+

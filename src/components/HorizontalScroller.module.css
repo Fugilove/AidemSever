@@ -1,0 +1,43 @@
+.wrap {
+  padding: 16px;
+  display: grid;
+  gap: 10px;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.controls {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.controls button {
+  border: 1px solid var(--border);
+  background: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(240px, 1fr);
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.track::-webkit-scrollbar {
+  height: 6px;
+}
+.track::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 6px;
+}
+
